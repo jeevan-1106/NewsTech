@@ -1,0 +1,71 @@
+/* Tech News theme: simple, readable, no inline CSS in the views. */
+:root {
+    --nt-brand: #1d4ed8;      /* brand blue: title, links */
+    --nt-text: #111827;
+    --nt-muted: #6b7280;
+    --nt-line: #d1d5db;
+    --nt-error: #b91c1c;
+    --nt-success: #15803d;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.1rem;
+    color: var(--nt-text);
+    background: #fff;
+}
+
+.nt-page { max-width: 960px; padding-top: 1rem; padding-bottom: 2rem; }
+
+h1, h2, h3 { font-weight: bold; }
+.nt-title { font-size: 2.4rem; }
+.nt-title a { color: var(--nt-text); text-decoration: none; }
+
+a { color: var(--nt-brand); }
+a:hover { color: #1e3a8a; }
+
+hr { border-top: 1px solid var(--nt-line); opacity: 1; }
+
+/* Top navigation bar (plain text links with separators) */
+.nt-bar { margin-bottom: .75rem; }
+.nt-bar a { margin-right: .15rem; }
+
+.nt-search input { width: 14rem; display: inline-block; }
+
+/* Article cards */
+.article-card {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--nt-line);
+}
+.article-card h3 { font-size: 1.3rem; margin-top: .75rem; }
+.article-card .nt-category,
+.nt-category { font-style: italic; color: var(--nt-muted); margin-bottom: .5rem; }
+.article-card img { width: 250px; max-width: 100%; height: auto; }
+.nt-article-img { width: 400px; max-width: 100%; height: auto; margin-bottom: 1rem; }
+
+.nt-meta { color: var(--nt-muted); font-size: .95rem; }
+
+/* Messages */
+.nt-flash { font-weight: bold; color: var(--nt-success); }
+.nt-error { font-weight: bold; color: var(--nt-error); }
+
+/* Forms: keep them narrow and stacked */
+.nt-form { max-width: 520px; }
+.nt-form label { display: block; margin-top: .75rem; }
+.nt-form input[type=text],
+.nt-form input[type=email],
+.nt-form input[type=password],
+.nt-form select,
+.nt-form textarea { width: 100%; }
+.nt-form button { margin-top: 1rem; }
+
+/* Comments */
+.comment { margin: 1rem 0; }
+.comment-author { font-weight: bold; }
+
+/* Admin tables */
+.nt-table { width: auto; }
+.nt-inline { display: inline; }
+.nt-inline input[type=text] { width: 12rem; }
+
+.pagination-plain b { margin: 0 .25rem; }
